@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            background-color: lightblue;
+            padding: 50px;
+        }
+
+        /* desktop-first approach */
+        /* start from largest to smallest viewpoint */
+
+        /* when screen size less than 1000px */
+        @media (max-width: 1000px) {
+            p {
+                background: pink;
+                padding: 30px;
+            }
+        }
+
+        /* when screen size less than 768px */
+        @media (max-width: 768px) {
+            p {
+                background: green;
+                padding: 20px;
+                color: #fff;
+            }
+        }
+
+        /* when screen size less than 480px */
+        @media (max-width: 480px) {
+            p {
+                background: red;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nobis eaque similique iste cum autem, ex ullam debitis
+        facilis consectetur ipsam, sapiente nostrum ad. Vitae, aperiam illum, labore possimus, illo blanditiis ipsam
+        assumenda delectus laborum quas repellendus et eos facere. Rem, cum magni commodi error nostrum reiciendis ad
+        dolores magnam, qui asperiores sed quod culpa, dicta repudiandae modi! Quod, quaerat eius? Quidem iusto qui,
+        tempore, illum dolorem enim corporis est minus hic rerum consequuntur sequi molestiae doloremque repellendus
+        fugiat nisi, ullam explicabo. Odit tempora dolore possimus officiis asperiores recusandae? Odit labore quis
+        inventore molestiae in? Consectetur dolore atque qui aspernatur voluptatum!</p>
+</body>
+
+</html>

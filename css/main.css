@@ -1,0 +1,478 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    color: var(--primary-dark-blue);
+}
+
+:root {
+    --primary-blue: #007bff;
+    --primary-dark-blue: #002b4e;
+    --secondary-green: #28a745;
+    --secondary-light-green: #5fcf70;
+    --secondary-dark-green: #208b3a;
+    --bg-white: #ffffff;
+    --text-white: #ffffff;
+    --text-black: #000000;
+}
+
+body{
+    font-family: Arial;
+}
+
+.logo{
+    width: 55px;
+    height: 55px;
+}
+
+.navbar{
+    /* background-color: cyan; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 90px;
+    height: 90px;
+    box-shadow: 0 0 10px rgba(235, 230, 230, 0.693);
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+    z-index: 10000000;
+}
+
+.nav-links a{
+    transition: .2s;
+}
+
+.nav-links a:hover{
+    border-bottom: 3px solid var(--primary-dark-blue);
+}
+
+.nav-buttons{
+    display: flex;
+    gap: 20px;
+}
+
+.btn{
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: var(--text-white);
+    display: block;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-active{
+    background-color: var(--secondary-dark-green);
+}
+
+.btn:hover{
+    background-color: var(--secondary-green);
+}
+
+.menu-icon, 
+.d-none{
+    display: none;
+}
+
+/* hero section starts */
+
+.hero-section{
+    min-height: calc(100vh - 90px);
+    background: whitesmoke;
+    padding: 50px;
+}
+
+.hero-main{
+    position: relative;
+    width: 90%;
+    height: 100%;
+    margin: auto;
+}
+
+.hero-img{
+    width: 100%;
+    height: 500px;
+    margin: auto;
+    object-fit: cover;
+    object-position: 50% 70%;
+
+}
+
+.hero-info{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    text-align: center;
+    backdrop-filter: blur(4px);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.hero-info *{
+    color: rgb(227, 172, 69);
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgba(0, 0, 0, 0.729);
+    font-size: 25px;
+}
+
+.sub-categories{
+    display: flex;
+    padding: 30px 0;
+    width: 70%;
+    margin: auto;
+    justify-content: space-evenly;
+}
+
+.sub-categories *{
+    text-align: center;
+}
+
+.sub-categories img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+} 
+
+/* hero section ends */
+
+/* skills section starts */
+
+.skills{
+    width: 100%;
+    /* background-color: var(--primary-blue); */
+    min-height: 500px;
+    display: flex;
+    padding: 30px;
+}
+
+.skills-info{
+    flex: 1;
+    /* background-color: aqua; */
+    padding: 20px 60px;
+}
+
+.skills-img{
+    flex: 1;
+    /* background-color: aquamarine; */
+}
+
+.info{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.info-card{
+    width: 250px;
+    position: relative;
+}
+
+.info-card::before{
+    content: "🏆";
+    position: absolute;
+    top: -7px;
+    left: -30px;
+    font-size: 1.3rem;
+}
+
+.info-card h4{
+    margin-bottom: 5px;
+}
+
+.skills-card{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.skills-card img{
+    height: 350px;
+    object-fit: cover;
+    object-position: top;
+    filter: drop-shadow(2px 2px 2px #222);
+}
+
+.shape {
+    position: absolute;
+    width: 280px; 
+    height: 260px;
+    background-color: rgb(188, 233, 248);
+    top: 50%;
+    left: 55%;
+    transform: translate(-50%, -32%) skew(-18deg);
+    z-index: -1;
+    border-radius: 15px; 
+}
+
+/* skills section ends */
+
+
+.section-title{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: var(--primary-dark-blue);
+}
+
+
+/* bootcamp section starts */
+
+.bootcamp{
+    width: 100%;
+    min-height: 70vh;
+    background-color: rgba(101, 187, 218, 0.115);
+    padding: 30px;
+}
+
+.highlight{
+    color: var(--secondary-green);
+}
+
+.bootcamp-container{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    padding: 20px 60px;
+}
+.bootcamp-info{
+    flex: 1;
+    border: none;
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.329);
+    border-radius: 20px;
+    /* border: 1px solid var(--secondary-green); */
+}
+
+.bootcamp-info-body{
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.bootcamp-info img{
+    width: 100%;
+    height: 250px;
+    border-radius: 20px 20px 0 0;
+    object-fit: cover;
+    object-position: 50% 20%;
+}
+
+/* Student Services */
+
+.services{
+    padding: 70px 8%;
+    background: #fff;
+}
+
+.services-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.service-card{
+    flex: 1;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.service-card:hover{
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+    transform: translateY(-8px);
+}
+
+.service-card img{
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.service-card h3{
+    margin-bottom: 15px;
+    color: var(--primary-dark-blue);
+}
+
+.service-card p{
+    color: #666;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* footer section starts */
+
+.footer {
+    background-color: var(--bg-white);
+    border-top: 1px solid #eef2f5;
+    font-family: Arial, sans-serif;
+    padding: 60px 90px 30px 90px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-col h3 {
+    font-size: 1rem;
+    color: var(--primary-dark-blue);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.footer-col ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-col ul a {
+    color: #666;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.footer-col ul a:hover {
+    color: var(--primary-blue);
+}
+
+/* Brand column modifications */
+.brand-col {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-logo {
+    font-size: 2rem;
+    color: #0066cc;
+    font-weight: 800;
+}
+
+.footer-logo span {
+    color: #ff9900;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.color-whatsapp {
+    background-color: #f1b812; /* Golden/yellow wrapper as per image */
+}
+
+.color-email {
+    background-color: #f1b812;
+}
+
+.contact-label {
+    display: block;
+    font-size: 0.75rem;
+    color: #999;
+}
+
+.contact-value {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: var(--primary-dark-blue);
+}
+
+/* Connect / Socials column */
+.connect-col {
+    flex: 1.5;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.social-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #007bff;
+    color: white !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.app-downloads {
+    display: flex;
+    gap: 10px;
+}
+
+.store-badge {
+    height: 35px;
+    object-fit: contain;
+}
+
+/* Footer Bottom Links & Info */
+.footer-bottom {
+    border-top: 1px solid #eef2f5;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-legal {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-legal a {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.footer-legal a:hover {
+    color: #666;
+}
+
+.footer-copyright {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* footer section ends */
